@@ -16,6 +16,19 @@
   .video iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
   .placeholder { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; color:#aab; font-size:14px; }
   .caption { font-size:12px; color:#556; padding:10px 4px 0; }
+
+  /* 参考资料下载区 */
+  .downloads { background:#f5f6f8; border-radius:12px; padding:16px 20px; margin-top:20px; }
+  .downloads b { display:block; font-size:14px; margin-bottom:6px; }
+  .downloads ul { list-style:none; margin:0; padding:0; }
+  .downloads li { display:flex; align-items:center; gap:10px; font-size:14px; line-height:1.5; padding:7px 0; }
+  .downloads a { color:#1f2d3d; text-decoration:none; word-break:break-all; }
+  .downloads a:hover { color:#1a56c4; text-decoration:underline; }
+  .ic { flex:none; width:22px; height:22px; border-radius:4px; color:#fff; font-size:9px; font-weight:700; display:flex; align-items:center; justify-content:center; letter-spacing:-.3px; }
+  .ic.pdf { background:#d93025; }
+  .ic.xls { background:#1e9e5a; font-size:12px; }
+  .ic.doc { background:#2563eb; font-size:12px; }
+  .ic.ppt { background:#ea6a1f; font-size:12px; }
 </style>
 </head>
 <body>
@@ -29,29 +42,16 @@
     2. 使用齿轮图标 ⚙ 选择「1080P」高清画质 | Use the gear icon to select 1080p HD<br>
     3. 确保网络连接稳定 | Ensure stable internet connection
   </div>
-<li>📝 <a href="files/JESC_Guide_for_Collecting_and_Analyzing_Worker_Grievance_Data_Chinese_Aug_20_2026.docx" download>Worker Grievance Data Guide 员工申诉数据收集与分析指南（中文）</a></li>
-  <h2>中文培训 Chinese Training</h2>
-  <div class="video" id="cn-video">
-    <!-- 中文视频：把下面 BVID 换成你的 B站 BV号，例如 "BV1xx411c7mD" -->
-    <div class="placeholder">中文视频即将上线 | Coming soon</div>
-  </div>
-  <div class="caption">WISE（JESC）2026 Training</div>
 
-  <h2>英语培训 English Training</h2>
-  <div class="video">
-    <iframe src="https://www.youtube.com/embed/cVonw2_gj0Q" title="WISEJESC 2026 Training EN"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-  </div>
-  <div class="caption">WISE（JESC）2026 Training</div>
-</div>
-
-<script>
-  const BVID = "BV1VAkyzME9a";  // ← 在这里填 B站 BV号
-  if (BVID) {
-    document.getElementById("cn-video").innerHTML =
-      '<iframe src="https://player.bilibili.com/player.html?bvid=' + BVID +
-      '&page=1&high_quality=1&autoplay=0" allowfullscreen="true" scrolling="no"></iframe>';
-  }
-</script>
-</body>
-</html>
+  <!-- 参考资料下载 / Reference Materials -->
+  <div class="downloads">
+    <b>📁 Reference Target Materials 参考资料</b>
+    <ul>
+      <li><span class="ic pdf">PDF</span><a href="files/FINAL_TGT_WISESurveyTraining_English_March_2026.pdf" download>FINAL_TGT_WISESurveyTraining_English_March_2026</a></li>
+      <li><span class="ic pdf">PDF</span><a href="files/FINAL_TGT_WISESurveyTraining_Factory_CHINESE_March_2026.pdf" download>FINAL_TGT_WISESurveyTraining_Factory_CHINESE_March_2026</a></li>
+      <li><span class="ic pdf">PDF</span><a href="files/FINAL_TGT_WISESurveyTraining_Factory_VIETNAMESE_March_2026.pdf" download>FINAL_TGT_WISESurveyTraining_Factory_VIETNAMESE_March_2026</a></li>
+      <li><span class="ic xls">S</span><a href="files/JESC_Action_Planning_Tool_Chinese_Sep_23_2026.xlsx" download>JESC_Action_Planning_Tool_Chinese_Sep_23_2026</a></li>
+      <li><span class="ic xls">S</span><a href="files/JESC_Action_Planning_Tool_English_Sep_23_2026.xlsx" download>JESC_Action_Planning_Tool_English_Sep_23_2026</a></li>
+      <li><span class="ic doc">W</span><a href="files/JESC_Guide_for_Collecting_and_Analyzing_Worker_Grievance_Data_Chinese_Aug_20_2026.docx" download>JESC_Guide_for_Collecting_and_Analyzing_Worker_Grievance_Data_Chinese_Aug_20_2026</a></li>
+      <li><span class="ic pdf">PDF</span><a href="files/JESC_Requirements_Sept_22_2026.pdf" download>JESC_Requirements_Sept_22_2026</a></li>
+      <li><span class="ic
